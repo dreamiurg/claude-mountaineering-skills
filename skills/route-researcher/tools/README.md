@@ -177,8 +177,9 @@ import json
 import sys
 import click
 
+
 @click.command()
-@click.option('--param', required=True)
+@click.option("--param", required=True)
 def cli(param: str):
     """Tool description"""
     try:
@@ -191,7 +192,8 @@ def cli(param: str):
         click.echo(json.dumps(output, indent=2))
         sys.exit(0)  # Don't hard-fail
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     cli()
 ```
 
@@ -201,12 +203,13 @@ if __name__ == '__main__':
 from click.testing import CliRunner
 from new_tool import cli
 
+
 def test_basic_functionality():
     runner = CliRunner()
-    result = runner.invoke(cli, ['--param', 'value'])
+    result = runner.invoke(cli, ["--param", "value"])
     assert result.exit_code == 0
     data = json.loads(result.output)
-    assert 'result' in data
+    assert "result" in data
 ```
 
 3. Add dependencies to `pyproject.toml` if needed

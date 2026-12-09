@@ -26,8 +26,6 @@ Ask Claude to research any mountain. The route-researcher skill pulls from 10+ m
 
 > **Other projects you might like:** [PNW Climb Planner](https://dreamiurg.net/pnw-climb-planner.html) · [mountaineers-mcp](https://github.com/dreamiurg/mountaineers-mcp) · [mountaineers-assistant](https://github.com/dreamiurg/mountaineers-assistant) · [peakbagger-cli](https://github.com/dreamiurg/peakbagger-cli)
 
-<a href='https://ko-fi.com/Q3N622FHZM' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-
 <p align="center">
   <img src="skills/route-researcher/assets/demo.gif" alt="Route Researcher Demo">
 </p>
@@ -243,4 +241,4 @@ Pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - **[peakbagger-cli](https://github.com/dreamiurg/peakbagger-cli)** — search and analyze PeakBagger.com peak data in your terminal
 - more at [dreamiurg.net/projects](https://dreamiurg.net/projects/)
 
-Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this project saved you time, you can [buy me a coffee](https://ko-fi.com/Q3N622FHZM) — appreciated, never expected.
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this project saved you time, you can [buy me a coffee](https://ko-fi.com/dreamiurg) — appreciated, never expected.
