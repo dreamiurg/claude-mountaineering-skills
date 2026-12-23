@@ -241,4 +241,4 @@ Pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - **[peakbagger-cli](https://github.com/dreamiurg/peakbagger-cli)** — search and analyze PeakBagger.com peak data in your terminal
 - more at [dreamiurg.net/projects](https://dreamiurg.net/projects/)
 
-Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this project saved you time, you can [buy me a coffee](https://ko-fi.com/dreamiurg) — appreciated, never expected.
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://buymeacoffee.com/dreamiurg) or [sponsor me on GitHub](https://github.com/sponsors/dreamiurg).
